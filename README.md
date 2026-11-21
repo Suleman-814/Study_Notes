@@ -56,8 +56,5 @@ If you'd like to improve the notes or add useful study resources, feel free to f
 
 This repository is intended for educational purposes only. All notes belong to their respective authors and are shared for learning and reference.
 
----
-
-If you find these notes helpful, consider giving this repository a star!
 
 **Thank You!!**
